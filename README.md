@@ -1,3 +1,4 @@
+
 # Hi 👋, I'm Utkarsh Sharma
 
 ### Backend & AI Integration Engineer | Node.js • Python • FastAPI • AWS • LLM APIs
@@ -14,20 +15,15 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 - ☁️ Experienced in AWS infrastructure, Docker, Linux, and production deployments.
 - 🗄️ Interested in scalable architectures, microservices, distributed systems, and database optimization.
 - 🌱 Currently exploring advanced Backend Engineering and AI integration.
-- 📫 Reach me at [**iutksharma@gmail.com**](mailto\:iutksharma@gmail.com)
+- 📫 Reach me at **[iutksharma@gmail.com](mailto:iutksharma@gmail.com)**
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-\<a href="[https://www.linkedin.com/in/iutksharma/](https://www.linkedin.com/in/iutksharma/)">
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="40" height="40" alt="LinkedIn"/>
-\</a>
-\<a href="[https://instagram.com/iutksharma](https://instagram.com/iutksharma)">
-\<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="40" height="40" alt="Instagram"/>
-\</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/iutksharma/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://instagram.com/iutksharma)
 
 ---
 
@@ -35,25 +31,19 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 
 **Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,java,bash](https://skillicons.dev/icons?i=js,ts,python,java,bash)" alt="Languages"/>
-\</p>
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java,bash)
 
 **Backend & Frameworks**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi](https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi)" alt="Backend"/>
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi)
 
 **Databases & Message Queues**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" alt="Databases"/>
-\</p>
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)
 
 **Cloud & DevOps**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github)" alt="Cloud and DevOps"/> \</p>
+![Cloud](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github)
 
 **AI & Integrations**
 
@@ -69,13 +59,11 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=iutksharma&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=iutksharma\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iutksharma&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center"> \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=iutksharma&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=iutksharma\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=iutksharma&theme=tokyonight&hide_border=true)
 
-\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iutksharma&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=iutksharma\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iutksharma&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
